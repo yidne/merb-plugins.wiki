@@ -21,10 +21,9 @@ add the following to your after_app_loads block
 
 * layout
 
-    %canvas{:width => "100%", :height => "100%", :bgcolor => "0xDDDDDD"}
-
-      = lz :reload_button if Merb.environment == "development"
-      = catch_content :for_layout
+     %canvas{:width => "100%", :height => "100%", :bgcolor => "0xDDDDDD"}
+       = lz :reload_button if Merb.environment == "development"
+       = catch_content :for_layout
 
 * view:
   * start by defining your resources:
