@@ -1,4 +1,4 @@
-* Install open laszlo 4.x on your dev machine http://www.openlaszlo.org/download
+* Install "open laszlo 4.x":http://www.openlaszlo.org/download on your dev machine 
 
 * Setup merb to handle laszlo requests
 
