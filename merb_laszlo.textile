@@ -14,9 +14,10 @@ add the following to your after_app_loads block
 * put the resources in a resources directory directly in your views or for global ones app/views/resources
 
 * workflow:
-    * you make your lzx/XML views using a regular template
-    * inside your action you do laszlo(render)
-    * when you hit the URL in dev mode, it does a bunch of magic and redirects you to the compiled version
+
+  * you make your lzx/XML views using a regular template
+  * inside your action you do laszlo(render)
+  * when you hit the URL in dev mode, it does a bunch of magic and redirects you to the compiled version
 
 * layout:
 
