@@ -19,7 +19,7 @@ add the following to your after_app_loads block
   * inside your action you do laszlo(render)
   * when you hit the URL in dev mode, it does a bunch of magic and redirects you to the compiled version
 
-* layout:
+* layout
 
     %canvas{:width => "100%", :height => "100%", :bgcolor => "0xDDDDDD"}
       = lz :reload_button if Merb.environment == "development"
@@ -29,8 +29,10 @@ add the following to your after_app_loads block
   * start by defining your resources:
 
     = lz :resource, "logo", "laszlo_store_header.png"
+
     = lz :resource, "video", "mediaplayer.png"
-    (resources being in app/views/resources)
+
+(resources being in app/views/resources)
 
   * setup your init block:
 
