@@ -1,0 +1,1 @@
+Welcome to the merb-plugins wiki!
