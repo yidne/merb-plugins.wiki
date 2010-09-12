@@ -26,11 +26,9 @@ add the following to your after_app_loads block
        = catch_content :for_layout
 
 * view:
-  * start by defining your resources:
-
-    = lz :resource, "logo", "laszlo_store_header.png"
-
-    = lz :resource, "video", "mediaplayer.png"
+  * start by defining your resources
+     = lz :resource, "logo", "laszlo_store_header.png"
+     = lz :resource, "video", "mediaplayer.png"
 
 (resources being in app/views/resources)
 
