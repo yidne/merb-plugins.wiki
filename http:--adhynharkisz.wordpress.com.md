@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <!--[if IE 7]>
 <html class="ie ie7" lang="id">
@@ -240,7 +239,7 @@ margin-bottom: 4px;
 		</div><!-- #main .wrapper -->
 	<footer id="colophon" role="contentinfo">
 		<div class="site-info">
-			Tema: <a href="http://theme.wordpress.com/themes/twentytwelve/" title="Learn more about this theme">Twenty Twelve</a>.			<a href="http://id.wordpress.com/?ref=footer" rel="generator">Blog pada WordPress.com</a>.
+			Tema: <a href="http://theme.wordpress.com/themes/adhynharkisz/" title="Learn more about this theme">napstr</a>.			<a href="http://id.wordpress.com/?ref=footer" rel="generator">Blog pada WordPress.com</a>.
 		</div><!-- .site-info -->
 	</footer><!-- #colophon -->
 </div><!-- #page -->
